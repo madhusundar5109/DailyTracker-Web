@@ -1,13 +1,12 @@
-DAILY TRACKER — WEB TEST BUILD
+DAILY TRACKER WEB APP — UPDATED MASTER DATA / TASK TRACKING MODEL
 
-Run locally: extract the ZIP and open index.html in a current Chrome, Edge, or Firefox browser. Data is stored in that browser's IndexedDB.
+Subjects tab: create subjects, topics, curriculum items, source URLs and estimated times. This is master data only; no progress is tracked here.
 
-Deploy to Vercel:
-1. Visit https://vercel.com/drop.
-2. Upload the extracted folder contents: index.html, manifest.webmanifest, sw.js.
-3. Use the static / Other preset; no build command is required.
-4. Deploy, then open the HTTPS URL once while online to cache the app shell.
+Tasks tab: create Normal tasks or Learning tasks. For a Learning task, choose a subject, then a topic. All curriculum items belonging to that topic load automatically into the task. Their progress is tracked independently inside that task. Overall task progress is the average of its curriculum percentages; completion requires every loaded item to be 100%. Existing tasks retain their copied curriculum if the master library is later edited.
 
-Features: dark responsive dashboard; normal and learning tasks; subjects, topics and curriculum; curriculum progress from 0–100%; automatic topic completion when all curriculum items reach 100%; manual completion for topics without curriculum; planned dates, deadlines, estimates, manual time entry; persistent start/pause/stop timer; search; recent activity; JSON backup and restore; IndexedDB and service-worker caching.
+Task tracking includes progress sliders, start/pause/stop timer, manual actual-time entry, task status, date and estimated time. Normal tasks do not need a subject.
 
-Data remains local to this browser/device and is not automatically synced. Use Backup regularly. This is the web build, not an Android APK.
+Data uses IndexedDB in the browser. Use Backup and Restore to transfer records. Data does not automatically sync between devices.
+
+Local test: extract ZIP and open index.html in a modern browser.
+Vercel: upload extracted folder contents to https://vercel.com/drop. Static/Other, no build command, root output. Open deployed HTTPS site online once to cache the offline app shell.
