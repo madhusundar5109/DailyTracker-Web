@@ -1,9 +1,8 @@
 {
   "name": "Daily Tracker",
-  "short_name": "Tracker",
+  "short_name": "Daily Tracker",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#0b1020",
-  "theme_color": "#0d111b",
-  "icons": []
+  "theme_color": "#0b1020"
 }

@@ -1,20 +1,13 @@
-DAILY TRACKER — OFFLINE WEB PREVIEW
+DAILY TRACKER — WEB TEST BUILD
 
-Fastest preview:
-1. Extract this ZIP.
-2. Open index.html in Chrome, Edge, or another modern browser.
-3. Add subjects and tasks. Data is stored locally in this browser using localStorage.
+Run locally: extract the ZIP and open index.html in a current Chrome, Edge, or Firefox browser. Data is stored in that browser's IndexedDB.
 
-Offline:
-- The app is self-contained and works after opening locally; its data stays in that browser profile.
-- For installable PWA/offline caching, serve this folder from localhost or an HTTPS static host, then use Chrome menu > Install app / Add to Home screen. Service workers do not run from file://.
+Deploy to Vercel:
+1. Visit https://vercel.com/drop.
+2. Upload the extracted folder contents: index.html, manifest.webmanifest, sw.js.
+3. Use the static / Other preset; no build command is required.
+4. Deploy, then open the HTTPS URL once while online to cache the app shell.
 
-Features:
-- Dark dashboard and today's task counts/progress
-- Subjects with comma-separated topics
-- Tasks with planned date, subject, topic, time limit, actual time, status and notes
-- Per-task and overall last-updated timestamps
-- Daily history
-- Local browser storage; no login or cloud service
+Features: dark responsive dashboard; normal and learning tasks; subjects, topics and curriculum; curriculum progress from 0–100%; automatic topic completion when all curriculum items reach 100%; manual completion for topics without curriculum; planned dates, deadlines, estimates, manual time entry; persistent start/pause/stop timer; search; recent activity; JSON backup and restore; IndexedDB and service-worker caching.
 
-This is a feature-preview web version. It is not yet the final native APK.
+Data remains local to this browser/device and is not automatically synced. Use Backup regularly. This is the web build, not an Android APK.
